@@ -1,6 +1,17 @@
 # BOM 
 
 
+# Pin Map
+
+`Pixel Pin = GPIO4`
+
+User button (P12) is connected GPIO12, HIGH when pressed. Requires internal-pull down:
+
+```
+gpio.mode(12,gpio.INPUT)
+gpio.write(12,gpio.LOW)
+```
+
 ## Enclosure
 
 ### Layers 
